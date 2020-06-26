@@ -27,7 +27,7 @@ that limit.
 Additionally:
 
 * Use spaces, not tabs
-* Lines should end with trailing spaces
+* Lines should not end with any trailing spaces
 * Files should end with a single empty newline
 
 **Tip**: 
